@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0136-single-number) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0344-reverse-string) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0242-valid-anagram) |
@@ -160,4 +163,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/SwedaElangovan-2802/leetcode/tree/master/1148-article-views-i) |
 | [1661-average-time-of-process-per-machine](https://github.com/SwedaElangovan-2802/leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SwedaElangovan-2802/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SwedaElangovan-2802/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
